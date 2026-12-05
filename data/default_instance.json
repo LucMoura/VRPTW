@@ -1,0 +1,80 @@
+{
+  "name": "default_vrptw_5_customers",
+  "vehicles": 2,
+  "capacity": 40,
+  "nodes": [
+    {
+      "id": 0,
+      "name": "Deposito",
+      "x": 0,
+      "y": 0,
+      "demand": 0,
+      "ready_time": 0,
+      "due_time": 140,
+      "service_time": 0,
+      "is_depot": true
+    },
+    {
+      "id": 1,
+      "name": "Cliente 1",
+      "x": 10,
+      "y": 10,
+      "demand": 10,
+      "ready_time": 10,
+      "due_time": 35,
+      "service_time": 5,
+      "is_depot": false
+    },
+    {
+      "id": 2,
+      "name": "Cliente 2",
+      "x": 20,
+      "y": 10,
+      "demand": 12,
+      "ready_time": 25,
+      "due_time": 60,
+      "service_time": 5,
+      "is_depot": false
+    },
+    {
+      "id": 3,
+      "name": "Cliente 3",
+      "x": 25,
+      "y": 25,
+      "demand": 15,
+      "ready_time": 50,
+      "due_time": 90,
+      "service_time": 5,
+      "is_depot": false
+    },
+    {
+      "id": 4,
+      "name": "Cliente 4",
+      "x": -10,
+      "y": 15,
+      "demand": 10,
+      "ready_time": 10,
+      "due_time": 40,
+      "service_time": 5,
+      "is_depot": false
+    },
+    {
+      "id": 5,
+      "name": "Cliente 5",
+      "x": -20,
+      "y": 20,
+      "demand": 14,
+      "ready_time": 40,
+      "due_time": 80,
+      "service_time": 5,
+      "is_depot": false
+    }
+  ],
+  "expected_optimal": {
+    "objective": 132.8,
+    "routes": [
+      {"sequence": [0, 1, 2, 3, 0], "load": 37, "distance": 75.31},
+      {"sequence": [0, 4, 5, 0], "load": 24, "distance": 57.49}
+    ]
+  }
+}
