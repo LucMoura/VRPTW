@@ -211,4 +211,4 @@ Campos por nó: `id`, `name`, `x`, `y`, `demand`, `ready_time` ($a_i$), `due_tim
 
 ## Licença
 
-MIT (ajuste conforme necessário).
+MIT 
